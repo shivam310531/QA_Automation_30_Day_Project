@@ -1,0 +1,24 @@
+{
+    "login_scenarios": [
+        {
+            "username": "tomsmith",
+            "password": "SuperSecretPassword!",
+            "expected_message": "You logged into a secure area!"
+        },
+        {
+            "username": "wronguser",
+            "password": "wrongpassword",
+            "expected_message": "Your username is invalid!"
+        },
+        {
+            "username": "tomsmith",
+            "password": "wrongpassword",
+            "expected_message": "Your password is invalid!"
+        },
+        {
+            "username": "wronguser",
+            "password": "SuperSecretPassword!",
+            "expected_message": "Your username is invalid!"
+        }
+    ]
+}

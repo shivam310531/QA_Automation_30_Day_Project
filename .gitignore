@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+reports/
+report.html
+order_receipt.pdf
+navigation.png

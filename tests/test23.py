@@ -63,7 +63,7 @@ def test_api_to_database_validation():
 
     # Step 2: Perform API action
     response = requests.post(
-        "http://127.0.0.1:5000/users",
+        "http://host.docker.internal:5000/users",
         json=payload
     )
 
@@ -75,7 +75,7 @@ def test_api_to_database_validation():
 
     # Step 4: Connect to MySQL
     connection = mysql.connector.connect(
-        host="localhost",
+        host="host.docker.internal",
         user="root",
         password=os.getenv("DB_PASSWORD"),
         database="qa_day23"
